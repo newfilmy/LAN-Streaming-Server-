@@ -1,4 +1,4 @@
-🎬 Termux Movie Library
+🎬 **Termux** Movie Library
 
 A lightweight personal video streaming server powered by Termux, PHP, and Nginx.
 
